@@ -16,11 +16,6 @@ I'm a software engineer at [BroTecs Technologies](https://www.brotecs.com) in Dh
 
 ### Toolbox
 
-**Monitor:** Zabbix, Elastic Stack, Wazuh, LLDP discovery<br>
-**Build:** TypeScript, React, Next.js, Node.js, Python, Go, PHP<br>
-**Run:** Linux, Docker, Nginx, AWS, GitHub Actions, pfSense<br>
-**AI:** MCP, RAG, LLM integration, n8n
-
 <p>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&amp;logo=javascript&amp;logoColor=F7DF1E" alt="JavaScript">
